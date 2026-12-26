@@ -2,7 +2,7 @@
 
 # Coating Control Centre: User Guide
 
-Version B0.2 r2 · Revised 26 December 2026 · Owner: Dynamic Technologies (Pvt) Ltd
+Version B0.2 r2 · Revised 26 December 2026 ·
 
 **For:** coating inspectors, QA/QC engineers, project engineers and supervisors.
 **Scope:** recording and screening coating work. It does not replace the project specification, the product TDS, the standards or an authorised engineer's decision.
