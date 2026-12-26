@@ -14,6 +14,7 @@ Feature labels: **AVAILABLE**, **PRELIMINARY**, **NOT YET IMPLEMENTED**, **REQUI
 <a id="h-demo"></a>
 
 ## Demo Mode and Real Project Mode
+![Banner](https://github.com/speedsri/Coating-Control-Centre/blob/76bb39fcde15188a2dfe7e97ca02d53ed337863b/Coating%20Control%20Centre%20(2).png)
 
 **AVAILABLE.** Demo Mode holds a fictitious project (DEMO-CCC-001, Example Client) that you can change freely. Its data is stored apart from real records.
 
